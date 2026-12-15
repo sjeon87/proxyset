@@ -1,0 +1,42 @@
+# proxyset profile configuration example
+# Location: ~/.config/proxyset/profiles/<name>.conf (Unix)
+#           %USERPROFILE%\.config\proxyset\profiles\<name>.conf (Windows)
+#
+# Note: Values are parsed line-by-line against an allowlist of keys.
+# Do NOT put arbitrary shell commands in this file.
+
+PROFILE_NAME="corp"
+
+# Proxy endpoints (scheme defaults to http:// if omitted; trailing slash is stripped)
+HTTP_PROXY="http://proxy.corp.local:8080"
+HTTPS_PROXY="http://proxy.corp.local:8080"
+ALL_PROXY=""
+
+# Comma-separated bypass list (supports hostnames, IPs, CIDRs, and .domain / *.domain)
+NO_PROXY="localhost,127.0.0.1,::1,.corp.local,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16"
+
+# Local custom/corporate/self-signed CA certificate files or directories (comma-separated)
+CERT_FILES=""
+
+# Optional HTTPS endpoint used to auto-extract untrusted corporate/MITM CA chain
+CERT_EXTRACT_URL="https://registry.npmjs.org"
+CERT_EXTRACT_PROXY=""
+
+# Targets to apply ("all" or comma-separated subset):
+# Unix:    env,os-proxy,os-cert,git,node,python,curl,java,go,docker
+# Windows: env,os-proxy,os-cert,git,node,python,curl,java,go,docker,wsl
+TARGETS="all"
+
+# macOS network service name (e.g., "Wi-Fi" or "auto" to detect default-route service)
+NETWORK_SERVICE="auto"
+
+# Auto-detection rules for `proxyset auto` and OS network-change hooks
+DETECT_SSIDS="CorpWiFi-5G,CorpWiFi"
+DETECT_GATEWAYS="10.20.0.1"
+DETECT_DNS_SUFFIXES="corp.local"
+DETECT_PROXY_REACHABLE="true"
+DETECT_PRIORITY="50"
+
+# Optional Go-specific overrides
+GOPROXY=""
+GOPRIVATE="*.corp.local"
