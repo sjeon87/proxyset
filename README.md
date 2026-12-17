@@ -44,13 +44,13 @@ chmod +x install.sh proxyset.sh
 One-liner install:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/sourjest/proxyset/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/sjeon87/proxyset/main/install.sh | bash
 ```
 
 Run directly without installing (interactive wizard):
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/sourjest/proxyset/main/proxyset.sh) init
+bash <(curl -fsSL https://raw.githubusercontent.com/sjeon87/proxyset/main/proxyset.sh) init
 ```
 
 ### Windows (PowerShell)
@@ -65,7 +65,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 One-liner install:
 
 ```powershell
-irm https://raw.githubusercontent.com/sourjest/proxyset/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/sjeon87/proxyset/main/install.ps1 | iex
 ```
 
 ---

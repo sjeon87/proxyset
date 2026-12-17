@@ -9,7 +9,7 @@ $isWinVar = Get-Variable -Name IsWindows -ErrorAction SilentlyContinue
 $isWin = ($env:OS -eq 'Windows_NT') -or ($PSVersionTable.PSEdition -eq 'Desktop') -or ($null -ne $isWinVar -and [bool]$isWinVar.Value)
 
 $defaultDir = if ($env:LOCALAPPDATA) { Join-Path $env:LOCALAPPDATA 'proxyset' } else { Join-Path (Join-Path $HOME '.local') 'proxyset' }
-$rawUrl = if ($env:PROXYSET_RAW_URL) { $env:PROXYSET_RAW_URL } else { 'https://raw.githubusercontent.com/sourjest/proxyset/main/proxyset.ps1' }
+$rawUrl = if ($env:PROXYSET_RAW_URL) { $env:PROXYSET_RAW_URL } else { 'https://raw.githubusercontent.com/sjeon87/proxyset/main/proxyset.ps1' }
 $installDir = $defaultDir
 $doUninstall = $false
 $noShellInit = $false

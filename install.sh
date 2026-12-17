@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-DEFAULT_RAW_URL="https://raw.githubusercontent.com/sourjest/proxyset/main/proxyset.sh"
+DEFAULT_RAW_URL="https://raw.githubusercontent.com/sjeon87/proxyset/main/proxyset.sh"
 PROXYSET_RAW_URL="${PROXYSET_RAW_URL:-$DEFAULT_RAW_URL}"
 INSTALL_DIR="${PROXYSET_INSTALL_DIR:-$HOME/.local/bin}"
 DO_UNINSTALL=0
